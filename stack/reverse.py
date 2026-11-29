@@ -2,6 +2,7 @@ stack = []
 
 
 stack.append(10)
+stack.append(100)
 stack.append(90)
 stack.append(90)
 stack.append(20)
