@@ -7,6 +7,7 @@ stack.append(60)
 stack.append(40)
 stack.append(10)
 stack.append(80)
+stack.append(67)
 print(stack)
 
 print("reverse in that", stack[::-1])
