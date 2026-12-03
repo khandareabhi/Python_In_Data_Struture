@@ -5,7 +5,7 @@ stack.append(20)
 stack.append(30)
 stack.append(40)
 stack.append(50)
-stack.append(60)
+stack.append(60) # add the new value is 60
 
 print(stack)
 
