@@ -11,7 +11,7 @@ print(stack)
 
 stack.pop()
 stack.pop()
-stack.pop()
+stack.pop()# delete the element using  the pop
 
 print(stack)
 
