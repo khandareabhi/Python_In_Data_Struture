@@ -11,6 +11,7 @@ print(stack)
 
 stack.pop()
 stack.pop()
+stack.pop()
 
 print(stack)
 
