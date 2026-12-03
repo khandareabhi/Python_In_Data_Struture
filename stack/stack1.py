@@ -20,6 +20,6 @@ print(stack[::-1]) # get the last element in this for the easy way in this for t
 if len(stack)==0:
     print("Empty stack") #stack is empty see there
 else:
-    print("Not Empty")
+    print("Not Empty") # stack is not empty
 
 print(stack[::-1])
