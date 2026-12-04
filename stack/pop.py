@@ -1,4 +1,4 @@
-stack=[]
+stack=[50,]
 
 stack.append(20)
 stack.append(30)
@@ -9,6 +9,7 @@ stack.append(70)
 
 print(stack)
 
+stack.pop()
 stack.pop()
 stack.pop()
 
