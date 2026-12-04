@@ -23,6 +23,7 @@ q1.enqueue(40) #updated this
 
 q1.enqueue(50) # updated this  add the 50 in the 
 q1.enqueue(60)
+
 q1.enqueue(70)
 
 print(q1.dequeue()) #deleted the item in that 
