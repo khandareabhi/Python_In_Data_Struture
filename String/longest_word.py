@@ -1,5 +1,6 @@
 s ="hello every one one" # string this 
 
+
 words=s.split()
 
 
