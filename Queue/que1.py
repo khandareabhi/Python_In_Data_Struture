@@ -17,6 +17,7 @@ q1=queue() # create the class object of queue USE THE CLASS TO ACCESS
 
 q1.enqueue(10)  # using add the 10
 q1.enqueue(20)  # using added the all element in the queue
+
 q1.enqueue(30) 
 q1.enqueue(40) #updated this 
 q1.enqueue(50) # updated this  add the 50 in the 
