@@ -20,6 +20,7 @@ q1.enqueue(20)  # using added the all element in the queue
 
 q1.enqueue(30) 
 q1.enqueue(40) #updated this 
+
 q1.enqueue(50) # updated this  add the 50 in the 
 q1.enqueue(60)
 q1.enqueue(70)
