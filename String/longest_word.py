@@ -4,6 +4,7 @@ s ="hello every one one" # string this
 words=s.split()
 
 
+
 result=" "
 
 for word in words:
