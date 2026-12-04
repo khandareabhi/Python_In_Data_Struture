@@ -1,4 +1,4 @@
-s ="hello every one one"
+s ="hello every one one" # string this 
 
 words=s.split()
 
