@@ -1,4 +1,4 @@
-s ="hello everyu one"
+s ="hello every one one"
 
 words=s.split()
 
