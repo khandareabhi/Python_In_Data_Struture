@@ -1,4 +1,5 @@
-class Node:
+
+class Node: # node class is created
     def __init__(self,data):
         self.data=data
         self.next=None
