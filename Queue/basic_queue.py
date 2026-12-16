@@ -2,6 +2,7 @@ queue=[40,50,60,70,45] #initializing the queue with some values
 
 queue.append(30)
 queue.append(40)
+queue.append(60)
 
 print(queue)  #print the queue after adding two elements at the end of the queue
 
