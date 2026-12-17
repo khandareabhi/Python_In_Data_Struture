@@ -11,7 +11,7 @@ while low<=high:
     if a[mid]==target:
         print("Target found at index:",mid)
         break
-    elif a[mid]<target:
+    elif a[mid]<target: #This is main logic in that
         low=mid+1
     else:
         high=mid-1 # logic
