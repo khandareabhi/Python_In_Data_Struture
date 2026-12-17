@@ -1,4 +1,4 @@
-a=[3,4,5,6,7,8,20,25]
+a=[3,4,5,6,7,8,20,6,89,92,25]
 
 target=int(input("Enter the target value:"))
 
