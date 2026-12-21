@@ -6,7 +6,7 @@ class Node: # node class is created
 
 node1=Node(10)
 node2=Node(20) #creating the node
-node3=Node(30)
+node3=Node(50)
 
 
 node1.next=node2
