@@ -17,7 +17,7 @@ count=0
 
 while current is not None:
     print(current.data)
-    count=count+1
+    count+=1
     current=current.next
 
 
