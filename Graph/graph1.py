@@ -7,6 +7,6 @@ graph={
 
 print("Graph") # print the graph 
 
-for node in graph:
+for node in graph: # using the for loop print the graph iterate the child in the tree
     print(node,"->",graph[node])
     
