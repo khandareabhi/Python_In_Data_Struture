@@ -5,7 +5,7 @@ graph={
     'D':['B','C']
 }
 
-print("Graph")
+print("Graph") # print the graph 
 
 for node in graph:
     print(node,"->",graph[node])
